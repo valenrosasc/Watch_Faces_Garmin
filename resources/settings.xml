@@ -1,0 +1,13 @@
+<settings>
+    <setting propertyKey="accentColor" title="@Strings.color_title">
+        <settingConfig type="list">
+            <listEntry value="0xFF69B4">Rosa</listEntry>
+            <listEntry value="0x00BFFF">Azul cielo</listEntry>
+            <listEntry value="0x7FFF00">Verde lima</listEntry>
+            <listEntry value="0xFFD700">Dorado</listEntry>
+            <listEntry value="0xFF6347">Coral</listEntry>
+            <listEntry value="0xDA70D6">Orquídea</listEntry>
+            <listEntry value="0xFFFFFF">Blanco</listEntry>
+        </settingConfig>
+    </setting>
+</settings>

@@ -1,0 +1,14 @@
+# Build outputs
+bin/
+*.prg
+*.mir
+*.mbc
+
+# Local signing keys (do not publish)
+developer_key.der
+developer_key.pem
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
